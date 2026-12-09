@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 374｜Starburst Cut-Out: keeps the photograph and turns the design into a Y2K street pop cut-out collage on warm cream. The core subject is closely cropped and enlarged into a centred emblem keeping its photographic texture with no cast shadow, clashing against hard-edged flat shapes as jagged starbursts bleed off upper left and lower right and a shrinking dot array weaves through. Hues follow the photo, pairing the subject's complement with a fluorescent clash in vivid high contrast. A short subject line sits lower left, joined marker strokes slant a concrete title across the subject, and a heavy ticket-stub date anchors top right. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-374 or asks for a Y2K pop cut-out, jagged starburst collage, marker lettering or ticket-stub poster from a photo.",
+  "short_description": "星爆抠图：把照片主体精准抠出放大，平贴在暖奶油底上，撞上锯齿星爆、圆点阵与斜压马克笔大字",
+  "zh-CN": {
+    "name": "星爆抠图",
+    "tagline": "把照片主体抠出放大平贴在暖奶油底上，撞上锯齿星爆、渐小圆点与马克笔大字。",
+    "look": "上半保持原照片的真实摄影风貌；下半换作暖奶油色底的波普抠图拼贴，提炼照片里的核心主体，局部特写放大成居中的视觉符号，精准剪裁后与硬边平涂的扁平几何图形嫁接在一起。主体保留原来的摄影质感、平贴在底面上不加投影，锯齿星爆与渐小圆点阵在主体前后穿插遮挡，让真实摄影直接撞上扁平色块；颜色跟着照片走，图形主色取主体的互补色并点缀一处荧光撞色，整体保持中高调、鲜亮高纯与强对比，带着雀跃、俏皮又热烈的气势。画面沿对角线展开，锯齿星爆压住左上和右下并向边外出血，地脚留得比天头更宽。文字只出现在下半：左下放一句主体说出的短对白，标题取自照片里的具体物件、动作或地点、不写感悟，用马克笔连笔斜向压过主体，右上角压一组票根式粗重日期作配重，用中文时一律写简体，透出千禧街头波普气息。",
+    "traits": [
+      "精准摄影抠图特写",
+      "暖奶油底平贴无投影",
+      "锯齿星爆与渐小圆点",
+      "互补色与荧光撞色",
+      "斜压马克笔字与票根日期"
+    ],
+    "good": [
+      "轮廓清楚、表情或形态鲜明的单个主体：笑着的狗、艳丽的鸟、做夸张表情的人、手里举着的零食",
+      "自带鲜明固有色、适合局部特写放大的日常物件与花果：甜甜圈、冰淇淋、耳机、向日葵",
+      "背景杂乱或平淡、想把环境全部去掉，只让主角在暖奶油底上跳出来的照片"
+    ],
+    "poor": [
+      "没有单个核心主体的宽阔风景、整条街景或大合影，无法特写放大成居中符号",
+      "想保留原始背景、追求安静低对比或暗沉氛围，或希望抠图背后带真实投影的需求",
+      "想把主体重画成扁平插画、用规整印刷字代替斜压马克笔字，或在标题里写抒情感悟的需求"
+    ]
+  },
+  "en": {
+    "name": "Starburst Cut-Out",
+    "tagline": "Enlarges your cut-out subject flat on warm cream, clashing with jagged starbursts, dots and marker type.",
+    "look": "The upper half keeps the true photographic look, while the lower half turns into a pop cut-out collage on a warm cream ground, distilling the core subject and enlarging it through close cropping into a centred emblem grafted onto flat geometric shapes. Using precise die-cut cropping, hard-edged flat colour and overlapping layers, the subject keeps its real photographic surface and lies flat with no cast shadow as jagged starbursts and a shrinking dot array weave behind and in front of it, setting photographic texture directly against flat graphics. The hues shift with each photograph, taking the main graphic colour from the subject's complement with a bright fluorescent clash as accent, locked to a mid-high key, vivid high chroma and strong contrast for a bouncy, playful, fiery feel along a diagonal frame where starbursts anchor upper left and lower right, bleed off the edges, and leave a larger bottom margin than top. Lettering belongs to the lower collage alone: one short line spoken by the subject at lower left, a title drawn from a concrete object, action or place in the photo with no reflections stepping diagonally across the subject in joined marker strokes, and a heavy ticket-stub date block in the top right corner as counterweight, with any Chinese written in simplified characters for a turn-of-the-millennium street pop look.",
+    "traits": [
+      "Close-cropped photographic cut-out",
+      "Warm cream ground, no cast shadow",
+      "Jagged starbursts and shrinking dots",
+      "Complementary and fluorescent hues",
+      "Diagonal marker title and ticket-stub date"
+    ],
+    "good": [
+      "A single subject with a bold outline or lively expression that holds up under close cropping: a smiling dog, a bright bird, an expressive portrait, a hand holding a treat",
+      "Everyday objects, foods and flowers with crisp edges and strong colour: a donut, an ice cream cone, headphones, a sunflower",
+      "Photos with plain or messy backgrounds you want stripped away so the cut-out subject jumps off a warm cream ground"
+    ],
+    "poor": [
+      "Wide landscapes, whole streets or large crowds with no single core subject to enlarge into a centred emblem",
+      "Requests to keep the original setting, hold a quiet muted or dark mood, or add a cast shadow behind the cut-out",
+      "Requests to redraw the subject as a flat illustration, use neat upright type instead of marker strokes, or write sentimental reflections as the title"
+    ]
+  },
+  "ja": {
+    "name": "スターバースト切り抜き",
+    "tagline": "写真の主体を精密に切り抜いて暖かなクリーム地に平貼りし、ギザギザの星とマーカー文字にぶつけます。",
+    "look": "上半分は元の写真のまま自然な写りを残し、下半分は暖かなクリーム色を地にしたポップな切り抜きコラージュとして、写真の中核となる主体をクローズアップで大きく中央に据え、平らな幾何学図形と異質に組み合わせます。精密な切り抜きと輪郭のはっきりした平塗り、前後の重なりを使い、主体は写真の質感を保ったまま影を落とさず平らに貼りつき、ギザギザの星形とだんだん小さくなる円点の列が前後を縫うように交差して、リアルな写真と平面が正面からぶつかります。色は写真ごとに変わり、図形の主色に主体の補色をとって蛍光の差し色を効かせた明るく鮮烈な強い対比で弾むように陽気で熱い空気を出し、左上と右下から縁の外へ裁ち落ちる星形と天より広い地で対角線の骨格を整えます。文字は下半分だけに置き、左下に主体が発する短いひと言、写真に写る具体的な物や動きや場所から取った感想めかない題名をマーカーの続け書きで主体に斜めに重ね、右上角に重みのある半券風の日付を釣り合いとして配し、中国語を使う場合は簡体字にしてミレニアム期のストリートポップらしい姿にまとめます。",
+    "traits": [
+      "精密な写真切り抜きクローズアップ",
+      "暖かなクリーム地と影なしの平貼り",
+      "ギザギザ星と小さくなる円点",
+      "補色と蛍光色の強い対比",
+      "斜めのマーカー題字と半券風の日付"
+    ],
+    "good": [
+      "クローズアップにしても映える輪郭や表情がはっきりした単体の主体：笑う犬、色鮮やかな鳥、豊かな表情の人物、手に持ったおやつ",
+      "輪郭が明快で色のはっきりした身近な物や食べ物、花：ドーナツ、アイスクリーム、ヘッドホン、ひまわり",
+      "単調だったり雑然としたりした背景を丸ごと取り除き、暖かなクリーム地の上で主役を前に押し出したい写真"
+    ],
+    "poor": [
+      "広がりのある風景、通り全体、大人数の集合写真など、中央に大きく抜き出せる単一の核がない写真",
+      "元の背景を残したい場合や、静かで低コントラスト・暗めの雰囲気、切り抜きの下に落ちるリアルな影を求める場合",
+      "主体を平面イラストに描き直したい場合、マーカー文字ではなく整った活字の題名にしたい場合、感想や名言風の言葉を載せたい場合"
+    ]
+  },
+  "ko": {
+    "name": "톱니별 컷아웃",
+    "tagline": "사진 속 주체를 정교하게 오려 크게 키운 뒤 따뜻한 크림 바탕에 평평하게 붙여 톱니별과 마커 글씨를 맞부딪힙니다.",
+    "look": "위쪽 절반은 원래 사진의 생생한 촬영 느낌을 그대로 두고, 아래쪽 절반은 따뜻한 크림색 바탕의 팝 컷아웃 콜라주로 꾸며 사진의 핵심 주체를 가까이 잘라 크게 키운 가운데 상징으로 세우고 평면 기하 도형과 이질적으로 맞붙입니다. 사진 몽타주와 정밀한 오려내기, 경계가 또렷한 평면 채색, 앞뒤 겹침을 써서 주체는 사진 본연의 질감을 살린 채 그림자 없이 평평하게 붙이고, 톱니 모양 별과 점점 작아지는 점무늬가 주체 앞뒤를 오가며 실제 사진과 평면 도형이 정면으로 부딪히게 합니다. 색상은 사진마다 달라져 도형의 주색은 주체의 보색에서 뽑고 형광 대비색으로 포인트를 주며, 밝고 선명한 고채도와 강한 대비로 경쾌하고 장난기 넘치며 뜨거운 기운을 만들고, 왼쪽 위와 오른쪽 아래 모서리 밖으로 넘치는 톱니별과 위쪽보다 넉넉한 아래 여백으로 대각선 골격을 잡습니다. 글자는 아래쪽에만 들어가 왼쪽 아래에 주체가 건네는 짧은 대사 한 줄, 사진 속 구체적인 사물이나 동작이나 장소에서 따온 감상 없는 제목을 마커 필기체로 주체 위로 비스듬히 얹고, 오른쪽 위 모서리에 묵직한 티켓형 날짜 묶음을 균형추로 두며 중국어를 쓸 때는 간체자로 적어 밀레니엄 스트리트 팝 감각을 완성합니다.",
+    "traits": [
+      "정교한 사진 컷아웃 클로즈업",
+      "따뜻한 크림 바탕과 무그림자 평면",
+      "톱니별과 작아지는 점무늬",
+      "보색과 형광색의 강한 대비",
+      "사선 마커 제목과 티켓형 날짜"
+    ],
+    "good": [
+      "가까이 잘라 키워도 또렷한 윤곽이나 표정이 살아 있는 단일 주체: 웃는 강아지, 색이 선명한 새, 표정이 풍부한 인물, 손에 든 간식",
+      "윤곽이 분명하고 색감이 살아 있어 보색 도형과 잘 맞부딪히는 일상 사물과 음식, 꽃: 도넛, 아이스크림, 헤드폰, 해바라기",
+      "밋밋하거나 복잡한 배경을 통째로 걷어내고 따뜻한 크림 바탕 위로 주인공만 돋보이게 띄우고 싶은 사진"
+    ],
+    "poor": [
+      "넓은 풍경이나 거리 전체, 여러 사람이 모인 단체 사진처럼 가운데 상징으로 크게 오려 낼 단일 주체가 없는 경우",
+      "원래 배경을 유지하거나 차분하고 어두운 저대비 분위기, 오려 낸 주체 뒤의 사실적인 그림자를 원하는 경우",
+      "주체를 평면 일러스트로 다시 그리거나, 사선 마커 글씨 대신 반듯한 인쇄 제목을 쓰거나, 감상적인 문구를 제목으로 넣고 싶은 경우"
+    ]
+  },
+  "ar": {
+    "name": "قصاصة النجمة المسنّنة",
+    "tagline": "يقصّ العنصر الرئيس في صورتك ويكبّره مسطّحاً على أرضية كريمية دافئة وسط نجوم مسنّنة ونقاط متدرّجة وخطّ ماركر مائل.",
+    "look": "يحفظ النصف العلوي الطابع الفوتوغرافي الحقيقي للصورة، بينما يتحوّل النصف السفلي إلى ملصق كولاج بوب مقصوص على أرضية كريمية دافئة، يستخلص العنصر الجوهري في الصورة ويكبّره باقتطاع مقرّب ليغدو رمزاً متوسطاً ملتحماً بأشكال هندسية مسطّحة. يعتمد الأسلوب على المونتاج الفوتوغرافي والقصّ الدقيق والتلوين المسطّح حادّ الحواف وتداخل الطبقات، فيحتفظ العنصر بملمسه الفوتوغرافي ويلتصق مسطّحاً بلا ظلّ ساقط، بينما تتخلّل أمامه وخلفه نجوم مسنّنة وصفوف نقاط تتضاءل تدريجياً لتصطدم الواقعية بالسطح المسطّح. تتغيّر الألوان تبعاً لكل صورة، إذ يُؤخذ اللون الرئيس للأشكال من اللون المكمّل للعنصر مع لمسة فلورية متضادة في سطوع متوسط إلى مرتفع وتشبع عالٍ وتباين قوي يبثّ حيوية ومرحاً وحماسة، على هيكل قطري تثبت فيه النجوم المسنّنة في أعلى اليسار وأسفل اليمين وتخرج عن الحافة مع هامش سفلي أوسع من العلوي. تقتصر الكتابة على النصف السفلي: عبارة قصيرة على لسان العنصر في أسفل اليسار، وعنوان مأخوذ من شيء أو فعل أو مكان محدد في الصورة من دون خواطر أو تأملات يُكتب بضربات ماركر متصلة مائلة تعبر فوق العنصر، وكتلة تاريخ ثقيلة بهيئة كعب تذكرة في الزاوية العليا اليمنى لتحقيق التوازن، وعند استخدام الصينية تُكتب بالأحرف المبسّطة بما يمنح العمل روح بوب الشارع من مطلع الألفية.",
+    "traits": [
+      "قصّ فوتوغرافي دقيق ومقرّب",
+      "أرضية كريمية مسطّحة بلا ظل",
+      "نجوم مسنّنة ونقاط متناقصة",
+      "ألوان مكمّلة مع لمسة فلورية",
+      "عنوان ماركر مائل وتاريخ بهيئة تذكرة"
+    ],
+    "good": [
+      "عنصر واحد واضح المحيط أو التعبير يصمد أمام التكبير المقرّب: كلب مبتسم، طائر زاهي الريش، بورتريه بتعبير لافت، يد تحمل حلوى",
+      "أشياء يومية وأطعمة وزهور ذات حواف واضحة وألوان قوية تتضاد مع الأشكال المسطّحة: دونات، مثلّجات، سماعات رأس، زهرة عباد شمس",
+      "صور ذات خلفية مزدحمة أو عادية ترغب في إزالتها تماماً لإبراز العنصر المقصوص فوق أرضية كريمية دافئة"
+    ],
+    "poor": [
+      "المناظر الطبيعية الواسعة أو الشوارع الكاملة أو الحشود التي تفتقر إلى عنصر محوري واحد يمكن تكبيره في المنتصف",
+      "طلب الإبقاء على الخلفية الأصلية، أو الحفاظ على أجواء هادئة داكنة قليلة التباين، أو إضافة ظلّ واقعي خلف القصاصة",
+      "طلب إعادة رسم العنصر كرسم توضيحي مسطّح، أو استبدال خطّ الماركر المائل بحروف مطبوعة منتظمة، أو كتابة عبارات وجدانية في العنوان"
+    ]
+  }
+}
