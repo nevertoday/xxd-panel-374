@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 374｜Starburst Cut-Out: keeps the photograph and turns the design into a Y2K street pop cut-out collage on warm cream. The core subject is closely cropped and enlarged into a centred emblem keeping its photographic texture with no cast shadow, clashing against hard-edged flat shapes as jagged starbursts bleed off upper left and lower right and a shrinking dot array weaves through. Hues follow the photo, pairing the subject's complement with a fluorescent clash in vivid high contrast. A short subject line sits lower left, joined marker strokes slant a concrete title across the subject, and a heavy ticket-stub date anchors top right. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-374 or asks for a Y2K pop cut-out, jagged starburst collage, marker lettering or ticket-stub poster from a photo.",
-  "short_description": "星爆抠图：把照片主体精准抠出放大，平贴在暖奶油底上，撞上锯齿星爆、圆点阵与斜压马克笔大字",
+  "short_description": "荧光星爆·摄影蒙太奇·快闪预告牌：把照片主体精准抠出放大，平贴在暖奶油底上，撞上锯齿星爆、圆点阵与斜压马克笔大字",
   "zh-CN": {
-    "name": "星爆抠图",
+    "name": "荧光星爆·摄影蒙太奇·快闪预告牌",
+    "old_name": "星爆抠图",
+    "open": "抠出来的特写平贴在奶油底上，原图背景全换成荧光星爆和圆点。右上角贴着日期票根。",
+    "points": [
+      {
+        "title": "气泡在旁边起哄",
+        "text": "红眼树蛙那张，它正死死扒着橙黄枝干没动，左下角的气泡偏在旁边喊「跳起来」。树蛙还没松爪，字倒先催起来了，看着就像下一秒就要弹出去。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "右上角那块压舱的红",
+        "text": "墨镜大笑那张，大块黑毛衣从左下铺开，左角还挤着黄气泡。左下这一带又重又紧。右上角斜贴一枚实心玫红票根，色块够厚。有这块红配重，整张画才不往左下坠。",
+        "sample": "sample-01.png"
+      }
+    ],
+    "trick": "不画阴影，怎么让主体从背景里跳出来？让两种东西硬碰：主体留着照片的细节和光，后头只放平涂的颜色。一个什么都有，一个什么都没有，前后自己就分开了。给家里的狗拍张大头照就能试。",
+    "trick_prompt": "暖奶油底波普拼贴，主体留摄影质感、无投影平贴；左上右下压星爆与渐小圆点，荧光撞色，斜压大字配票根。",
+    "when": "动作张开或表情鲜明的单主体照片：大笑的人脸、奔跑的狗、举臂的背影。",
     "tagline": "把照片主体抠出放大平贴在暖奶油底上，撞上锯齿星爆、渐小圆点与马克笔大字。",
     "look": "上半保持原照片的真实摄影风貌；下半换作暖奶油色底的波普抠图拼贴，提炼照片里的核心主体，局部特写放大成居中的视觉符号，精准剪裁后与硬边平涂的扁平几何图形嫁接在一起。主体保留原来的摄影质感、平贴在底面上不加投影，锯齿星爆与渐小圆点阵在主体前后穿插遮挡，让真实摄影直接撞上扁平色块；颜色跟着照片走，图形主色取主体的互补色并点缀一处荧光撞色，整体保持中高调、鲜亮高纯与强对比，带着雀跃、俏皮又热烈的气势。画面沿对角线展开，锯齿星爆压住左上和右下并向边外出血，地脚留得比天头更宽。文字只出现在下半：左下放一句主体说出的短对白，标题取自照片里的具体物件、动作或地点、不写感悟，用马克笔连笔斜向压过主体，右上角压一组票根式粗重日期作配重，用中文时一律写简体，透出千禧街头波普气息。",
     "traits": [

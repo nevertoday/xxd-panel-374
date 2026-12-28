@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 374"
-  short_description: "星爆抠图：把照片主体精准抠出放大，平贴在暖奶油底上，撞上锯齿星爆、圆点阵与斜压马克笔大字"
+  short_description: "荧光星爆·摄影蒙太奇·快闪预告牌：把照片主体精准抠出放大，平贴在暖奶油底上，撞上锯齿星爆、圆点阵与斜压马克笔大字"
   default_prompt: "Use $xxd-panel-374 to turn my photo into Starburst Cut-Out artwork."
