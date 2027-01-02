@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 374｜Starburst Cut-Out
+# XXD Panel 374｜Fluorescent Starburst · Photomontage · Pop-Up Event Sign
 
 **Enlarges your cut-out subject flat on warm cream, clashing with jagged starbursts, dots and marker type.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+The cut-out close-up sits flat on a cream ground, with the original photo background replaced by fluorescent starbursts and dots. A ticket stub with a date is stuck in the top-right corner.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="The speech bubble chimes in"><br><sub>06 · Red-eyed tree frog</sub><br><strong>The speech bubble chimes in</strong><br>In the red-eyed tree frog image, it is clinging to an orange-yellow branch without moving, while the speech bubble in the lower-left corner calls out “跳起来” (Jump up). The frog has not let go yet, but the words are already urging it on. It looks ready to spring at any second.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-01.png" alt="A weighty patch of red in the top right"><br><sub>01 · Laughing woman in sunglasses</sub><br><strong>A weighty patch of red in the top right</strong><br>In the laughing-in-sunglasses image, a large area of black jumper fills the lower left, with a yellow speech bubble crammed into the left corner. That lower-left area feels heavy and tight. A solid hot-pink ticket is pasted at an angle in the top-right corner, a hefty block of colour. That hot-pink counterweight keeps the whole image from tipping down to the left.</td>
+  </tr>
+</table>
+
+**Steal this trick:** How do you make the subject pop out from the background without drawing a shadow? Set two things in sharp contrast: keep the photographic detail and light on the subject, and use only flat colour behind it. One has everything; the other has nothing. The foreground and background separate on their own. Try it with a close-up portrait of your dog.
+
+Copy this line:
+
+> Warm cream-ground pop collage, subject kept photographic with no cast shadow, placed flat; starbursts and dots that grow smaller, layered over the top left and bottom right, clashing fluorescent colours, large slanted lettering pressed across the subject with a ticket stub.
+
+**When to use it:** Single-subject photos with an open pose or a strong expression: a laughing face, a running dog, a back view with arms raised.
+
+**Formerly:** Starburst Cut-Out<br>**Keywords:** Close-cropped photographic cut-out · Warm cream ground, no cast shadow · Jagged starbursts and shrinking dots · Complementary and fluorescent hues · Diagonal marker title and ticket-stub date
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 374 prompt.
 
-- **What it looks like:** The upper half keeps the true photographic look, while the lower half turns into a pop cut-out collage on a warm cream ground, distilling the core subject and enlarging it through close cropping into a centred emblem grafted onto flat geometric shapes. Using precise die-cut cropping, hard-edged flat colour and overlapping layers, the subject keeps its real photographic surface and lies flat with no cast shadow as jagged starbursts and a shrinking dot array weave behind and in front of it, setting photographic texture directly against flat graphics. The hues shift with each photograph, taking the main graphic colour from the subject's complement with a bright fluorescent clash as accent, locked to a mid-high key, vivid high chroma and strong contrast for a bouncy, playful, fiery feel along a diagonal frame where starbursts anchor upper left and lower right, bleed off the edges, and leave a larger bottom margin than top. Lettering belongs to the lower collage alone: one short line spoken by the subject at lower left, a title drawn from a concrete object, action or place in the photo with no reflections stepping diagonally across the subject in joined marker strokes, and a heavy ticket-stub date block in the top right corner as counterweight, with any Chinese written in simplified characters for a turn-of-the-millennium street pop look.
-- **Keywords:** Close-cropped photographic cut-out · Warm cream ground, no cast shadow · Jagged starbursts and shrinking dots · Complementary and fluorescent hues · Diagonal marker title and ticket-stub date
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

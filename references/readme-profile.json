@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 374｜Starburst Cut-Out: keeps the photograph and turns the design into a Y2K street pop cut-out collage on warm cream. The core subject is closely cropped and enlarged into a centred emblem keeping its photographic texture with no cast shadow, clashing against hard-edged flat shapes as jagged starbursts bleed off upper left and lower right and a shrinking dot array weaves through. Hues follow the photo, pairing the subject's complement with a fluorescent clash in vivid high contrast. A short subject line sits lower left, joined marker strokes slant a concrete title across the subject, and a heavy ticket-stub date anchors top right. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-374 or asks for a Y2K pop cut-out, jagged starburst collage, marker lettering or ticket-stub poster from a photo.",
+  "skill_description": "XXD Panel 374｜Fluorescent Starburst · Photomontage · Pop-Up Event Sign: keeps the photograph and turns the design into a Y2K street pop cut-out collage on warm cream. The core subject is closely cropped and enlarged into a centred emblem keeping its photographic texture with no cast shadow, clashing against hard-edged flat shapes as jagged starbursts bleed off upper left and lower right and a shrinking dot array weaves through. Hues follow the photo, pairing the subject's complement with a fluorescent clash in vivid high contrast. A short subject line sits lower left, joined marker strokes slant a concrete title across the subject, and a heavy ticket-stub date anchors top right. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-374 or asks for a Y2K pop cut-out, jagged starburst collage, marker lettering or ticket-stub poster from a photo.",
   "short_description": "荧光星爆·摄影蒙太奇·快闪预告牌：把照片主体精准抠出放大，平贴在暖奶油底上，撞上锯齿星爆、圆点阵与斜压马克笔大字",
   "zh-CN": {
     "name": "荧光星爆·摄影蒙太奇·快闪预告牌",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Starburst Cut-Out",
+    "name": "Fluorescent Starburst · Photomontage · Pop-Up Event Sign",
+    "old_name": "Starburst Cut-Out",
+    "open": "The cut-out close-up sits flat on a cream ground, with the original photo background replaced by fluorescent starbursts and dots. A ticket stub with a date is stuck in the top-right corner.",
+    "points": [
+      {
+        "title": "The speech bubble chimes in",
+        "text": "In the red-eyed tree frog image, it is clinging to an orange-yellow branch without moving, while the speech bubble in the lower-left corner calls out “跳起来” (Jump up). The frog has not let go yet, but the words are already urging it on. It looks ready to spring at any second.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "A weighty patch of red in the top right",
+        "text": "In the laughing-in-sunglasses image, a large area of black jumper fills the lower left, with a yellow speech bubble crammed into the left corner. That lower-left area feels heavy and tight. A solid hot-pink ticket is pasted at an angle in the top-right corner, a hefty block of colour. That hot-pink counterweight keeps the whole image from tipping down to the left.",
+        "sample": "sample-01.png"
+      }
+    ],
+    "trick": "How do you make the subject pop out from the background without drawing a shadow? Set two things in sharp contrast: keep the photographic detail and light on the subject, and use only flat colour behind it. One has everything; the other has nothing. The foreground and background separate on their own. Try it with a close-up portrait of your dog.",
+    "trick_prompt": "Warm cream-ground pop collage, subject kept photographic with no cast shadow, placed flat; starbursts and dots that grow smaller, layered over the top left and bottom right, clashing fluorescent colours, large slanted lettering pressed across the subject with a ticket stub.",
+    "when": "Single-subject photos with an open pose or a strong expression: a laughing face, a running dog, a back view with arms raised.",
     "tagline": "Enlarges your cut-out subject flat on warm cream, clashing with jagged starbursts, dots and marker type.",
     "look": "The upper half keeps the true photographic look, while the lower half turns into a pop cut-out collage on a warm cream ground, distilling the core subject and enlarging it through close cropping into a centred emblem grafted onto flat geometric shapes. Using precise die-cut cropping, hard-edged flat colour and overlapping layers, the subject keeps its real photographic surface and lies flat with no cast shadow as jagged starbursts and a shrinking dot array weave behind and in front of it, setting photographic texture directly against flat graphics. The hues shift with each photograph, taking the main graphic colour from the subject's complement with a bright fluorescent clash as accent, locked to a mid-high key, vivid high chroma and strong contrast for a bouncy, playful, fiery feel along a diagonal frame where starbursts anchor upper left and lower right, bleed off the edges, and leave a larger bottom margin than top. Lettering belongs to the lower collage alone: one short line spoken by the subject at lower left, a title drawn from a concrete object, action or place in the photo with no reflections stepping diagonally across the subject in joined marker strokes, and a heavy ticket-stub date block in the top right corner as counterweight, with any Chinese written in simplified characters for a turn-of-the-millennium street pop look.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "スターバースト切り抜き",
-    "tagline": "写真の主体を精密に切り抜いて暖かなクリーム地に平貼りし、ギザギザの星とマーカー文字にぶつけます。",
+    "name": "蛍光星形の光・フォトモンタージュ・ポップアップ告知板",
+    "old_name": "スターバースト切り抜き",
+    "open": "切り抜いたクローズアップをクリーム色の地に平らに貼り付け、元の写真の背景は蛍光色の星形の光とドットにすっかり置き換えています。右上には日付入りのチケット半券が貼られています。",
+    "points": [
+      {
+        "title": "吹き出しが横で大騒ぎ",
+        "text": "アカメアマガエルの絵では、オレンジがかった黄色の枝にぎゅっとしがみついたまま、じっとしています。左下の吹き出しだけが「跳起来」（跳び上がれ）と叫んでいます。カエルはまだ枝をつかんだままなのに、文字が先にせかしていて、次の瞬間には飛び出しそうです。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "右上で重しになる赤",
+        "text": "サングラスで大笑いする人の絵では、大きな黒いセーターが左下から広がり、左の隅には黄色い吹き出しも押し込まれています。左下あたりは重く、ぎゅっと詰まっています。右上には、ベタ塗りの濃いローズピンクのチケット半券が斜めに貼られています。厚みのある色のかたまりです。このローズピンクが重しになるので、絵全体が左下に傾かずにすみます。",
+        "sample": "sample-01.png"
+      }
+    ],
+    "trick": "影を描かずに、どうすれば主役を背景から浮き立たせられるでしょう？2つのものをぶつけます。主役には写真の細部と光を残し、後ろにはベタ塗りの色だけを置きます。片方には何もかもあり、もう片方には何もない。その差で前後が自然に分かれます。家の犬のクローズアップ写真を1枚撮れば試せます。",
+    "trick_prompt": "暖かいクリーム色の地のポップコラージュ。主役には写真の質感を残し、影を落とさず平らに貼り付ける。左上と右下に星形の光と小さくなるドット。蛍光色のぶつかり合い。斜めに置いた大きな文字とチケット半券。",
+    "when": "動きが大きいか、表情がはっきりしている、主役が1つの写真。大笑いする人の顔、走る犬、腕を上げた後ろ姿。",
+    "tagline": "写真から精密に切り抜いた主役を暖かなクリーム色の地に大きく平らに貼り、ギザギザの星形の光や小さくなるドット、マーカーの大きな文字をぶつけます。",
     "look": "上半分は元の写真のまま自然な写りを残し、下半分は暖かなクリーム色を地にしたポップな切り抜きコラージュとして、写真の中核となる主体をクローズアップで大きく中央に据え、平らな幾何学図形と異質に組み合わせます。精密な切り抜きと輪郭のはっきりした平塗り、前後の重なりを使い、主体は写真の質感を保ったまま影を落とさず平らに貼りつき、ギザギザの星形とだんだん小さくなる円点の列が前後を縫うように交差して、リアルな写真と平面が正面からぶつかります。色は写真ごとに変わり、図形の主色に主体の補色をとって蛍光の差し色を効かせた明るく鮮烈な強い対比で弾むように陽気で熱い空気を出し、左上と右下から縁の外へ裁ち落ちる星形と天より広い地で対角線の骨格を整えます。文字は下半分だけに置き、左下に主体が発する短いひと言、写真に写る具体的な物や動きや場所から取った感想めかない題名をマーカーの続け書きで主体に斜めに重ね、右上角に重みのある半券風の日付を釣り合いとして配し、中国語を使う場合は簡体字にしてミレニアム期のストリートポップらしい姿にまとめます。",
     "traits": [
-      "精密な写真切り抜きクローズアップ",
-      "暖かなクリーム地と影なしの平貼り",
-      "ギザギザ星と小さくなる円点",
-      "補色と蛍光色の強い対比",
-      "斜めのマーカー題字と半券風の日付"
+      "写真から精密に切り抜いたクローズアップ",
+      "暖かなクリーム色の地に平貼り、影なし",
+      "ギザギザの星形の光と小さくなるドット",
+      "補色と蛍光色のぶつかり合い",
+      "斜めに置いたマーカー文字とチケット半券の日付"
     ],
     "good": [
       "クローズアップにしても映える輪郭や表情がはっきりした単体の主体：笑う犬、色鮮やかな鳥、豊かな表情の人物、手に持ったおやつ",
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "톱니별 컷아웃",
-    "tagline": "사진 속 주체를 정교하게 오려 크게 키운 뒤 따뜻한 크림 바탕에 평평하게 붙여 톱니별과 마커 글씨를 맞부딪힙니다.",
+    "name": "형광 스타버스트 · 포토몽타주 · 팝업 이벤트 예고판",
+    "old_name": "톱니별 컷아웃",
+    "open": "오려낸 클로즈업을 크림색 바탕에 납작하게 붙이고, 원본 사진의 배경은 형광 별 모양 광채와 점무늬로 전부 바꿨어요. 오른쪽 위에는 날짜가 적힌 티켓 조각을 붙였어요.",
+    "points": [
+      {
+        "title": "옆에서 재촉하는 말풍선",
+        "text": "붉은눈청개구리 그림에서는 주황빛 노란 가지를 꽉 붙잡은 채 꼼짝하지 않아요. 그런데 왼쪽 아래 말풍선은 옆에서 '跳起来' (뛰어올라)라고 외쳐요. 청개구리는 아직 가지를 놓지 않았는데 글자가 먼저 재촉하니, 다음 순간 튀어 오를 것처럼 보여요.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "오른쪽 위를 눌러 주는 붉은색",
+        "text": "선글라스를 쓰고 활짝 웃는 사람 그림에서는 커다란 검은 스웨터가 왼쪽 아래부터 펼쳐지고, 왼쪽 아래 모서리에는 노란 말풍선도 끼어 있어요. 왼쪽 아래쪽이 무겁고 꽉 차 있죠. 오른쪽 위에 선명한 자홍색 티켓 조각 하나를 비스듬히 붙였어요. 묵직한 색 덩어리가 균형을 잡아 주니 그림 전체가 왼쪽 아래로 기울지 않아요.",
+        "sample": "sample-01.png"
+      }
+    ],
+    "trick": "그림자를 그리지 않고도 주인공을 배경에서 어떻게 도드라지게 할까요? 두 가지를 세게 부딪치게 해요. 주인공은 사진의 디테일과 빛을 그대로 살리고, 뒤에는 평면 채색만 둬요. 한쪽에는 사진의 디테일과 빛이 있고 다른 쪽에는 평면 채색만 있으니 앞뒤가 저절로 갈라져요. 집에서 키우는 개의 얼굴을 클로즈업으로 찍으면 바로 해볼 수 있어요.",
+    "trick_prompt": "따뜻한 크림색 바탕의 팝아트 콜라주, 주인공은 사진 질감을 살려 그림자 없이 납작하게 붙이기, 왼쪽 위에 별 모양 광채를, 오른쪽 아래에 점점 작아지는 점무늬를 배치하기, 형광색 대비, 큼직한 글자를 비스듬히 얹고 티켓 조각 추가",
+    "when": "동작이 크게 펼쳐지거나 표정이 뚜렷한 단독 주인공 사진: 크게 웃는 얼굴, 달리는 개, 팔을 든 뒷모습.",
+    "tagline": "사진 속 주인공을 오려 크게 키워 따뜻한 크림색 바탕에 납작하게 붙이고, 톱니 모양 스타버스트와 점점 작아지는 점무늬, 마커로 쓴 큰 글자와 강한 대비를 이뤄요.",
     "look": "위쪽 절반은 원래 사진의 생생한 촬영 느낌을 그대로 두고, 아래쪽 절반은 따뜻한 크림색 바탕의 팝 컷아웃 콜라주로 꾸며 사진의 핵심 주체를 가까이 잘라 크게 키운 가운데 상징으로 세우고 평면 기하 도형과 이질적으로 맞붙입니다. 사진 몽타주와 정밀한 오려내기, 경계가 또렷한 평면 채색, 앞뒤 겹침을 써서 주체는 사진 본연의 질감을 살린 채 그림자 없이 평평하게 붙이고, 톱니 모양 별과 점점 작아지는 점무늬가 주체 앞뒤를 오가며 실제 사진과 평면 도형이 정면으로 부딪히게 합니다. 색상은 사진마다 달라져 도형의 주색은 주체의 보색에서 뽑고 형광 대비색으로 포인트를 주며, 밝고 선명한 고채도와 강한 대비로 경쾌하고 장난기 넘치며 뜨거운 기운을 만들고, 왼쪽 위와 오른쪽 아래 모서리 밖으로 넘치는 톱니별과 위쪽보다 넉넉한 아래 여백으로 대각선 골격을 잡습니다. 글자는 아래쪽에만 들어가 왼쪽 아래에 주체가 건네는 짧은 대사 한 줄, 사진 속 구체적인 사물이나 동작이나 장소에서 따온 감상 없는 제목을 마커 필기체로 주체 위로 비스듬히 얹고, 오른쪽 위 모서리에 묵직한 티켓형 날짜 묶음을 균형추로 두며 중국어를 쓸 때는 간체자로 적어 밀레니엄 스트리트 팝 감각을 완성합니다.",
     "traits": [
-      "정교한 사진 컷아웃 클로즈업",
-      "따뜻한 크림 바탕과 무그림자 평면",
-      "톱니별과 작아지는 점무늬",
+      "사진을 정교하게 오려낸 클로즈업",
+      "따뜻한 크림색 바탕에 그림자 없이 납작하게 붙이기",
+      "톱니 모양 스타버스트와 점점 작아지는 점무늬",
       "보색과 형광색의 강한 대비",
-      "사선 마커 제목과 티켓형 날짜"
+      "비스듬히 얹은 마커 글자와 티켓 조각 날짜"
     ],
     "good": [
       "가까이 잘라 키워도 또렷한 윤곽이나 표정이 살아 있는 단일 주체: 웃는 강아지, 색이 선명한 새, 표정이 풍부한 인물, 손에 든 간식",
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "قصاصة النجمة المسنّنة",
-    "tagline": "يقصّ العنصر الرئيس في صورتك ويكبّره مسطّحاً على أرضية كريمية دافئة وسط نجوم مسنّنة ونقاط متدرّجة وخطّ ماركر مائل.",
+    "name": "انفجار نجمي فلوري · مونتاج فوتوغرافي · لوحة إعلان لفعالية مؤقتة",
+    "old_name": "قصاصة النجمة المسنّنة",
+    "open": "لقطة مقرّبة مقصوصة ومسطّحة على خلفية كريمية. استُبدلت خلفية الصورة الأصلية بالكامل بانفجارات نجمية فلورية ونقاط. وفي الزاوية العليا اليمنى تذكرة تحمل التاريخ.",
+    "points": [
+      {
+        "title": "فقاعة تهتف من الجانب",
+        "text": "في صورة ضفدع الشجر أحمر العينين، يتشبث بقوة بغصن برتقالي مصفر ولا يتحرك، بينما تصيح الفقاعة في أسفل اليسار «跳起来» (اقفز). لم يفكّ الضفدع قبضته عن الغصن بعد، لكن الكلمات تحثّه على القفز؛ فتبدو قفزته وشيكة.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "فوشيا يوازن الصورة من أعلى اليمين",
+        "text": "في صورة الشخص الضاحك بالنظارات الشمسية، تنتشر مساحة كبيرة من السترة السوداء من أسفل اليسار، وتزاحمها فقاعة صفراء عند الزاوية السفلى اليسرى. هذه الناحية ثقيلة ومكتظة. وفي الزاوية العليا اليمنى تذكرة بلون فوشيا، موضوعة بزاوية وبمساحة لونية مصمتة وكثيفة. هذا الوزن اللوني يوازن أسفل اليسار، فلا تميل الصورة كلها إلى أسفل اليسار.",
+        "sample": "sample-01.png"
+      }
+    ],
+    "trick": "كيف تجعل العنصر الرئيس يبرز من الخلفية من دون رسم ظل؟ اجعل شيئين يتصادمان بوضوح: احتفظ بتفاصيل الصورة وإضاءتها في العنصر الرئيس، وضع خلفه ألواناً مسطحة فقط. في أحدهما تفاصيل كثيرة، وفي الآخر ألوان مسطحة فقط، فينفصل الأمام عن الخلف وحده. جرّب ذلك بالتقاط صورة قريبة لوجه كلبك في البيت.",
+    "trick_prompt": "كولاج بوب آرت على خلفية كريمية دافئة، احتفظ بالملمس الفوتوغرافي للعنصر الرئيس واجعله مسطحاً بلا ظل؛ انفجارات نجمية ونقاط يتناقص حجمها عند أعلى اليسار وأسفل اليمين، ألوان فلورية متصادمة، كلمات كبيرة مائلة مع تذكرة.",
+    "when": "صور لشخص أو حيوان واحد بحركة مفتوحة أو بتعبير واضح: وجه يضحك، كلب يركض، أو شخص من الخلف يرفع ذراعيه.",
+    "tagline": "يحوّل العنصر المقتطع من الصورة إلى لقطة كبيرة ومسطّحة على خلفية كريمية دافئة، تتصادم معه انفجارات نجمية مسنّنة ونقاط يتناقص حجمها وكلمات كبيرة بقلم ماركر.",
     "look": "يحفظ النصف العلوي الطابع الفوتوغرافي الحقيقي للصورة، بينما يتحوّل النصف السفلي إلى ملصق كولاج بوب مقصوص على أرضية كريمية دافئة، يستخلص العنصر الجوهري في الصورة ويكبّره باقتطاع مقرّب ليغدو رمزاً متوسطاً ملتحماً بأشكال هندسية مسطّحة. يعتمد الأسلوب على المونتاج الفوتوغرافي والقصّ الدقيق والتلوين المسطّح حادّ الحواف وتداخل الطبقات، فيحتفظ العنصر بملمسه الفوتوغرافي ويلتصق مسطّحاً بلا ظلّ ساقط، بينما تتخلّل أمامه وخلفه نجوم مسنّنة وصفوف نقاط تتضاءل تدريجياً لتصطدم الواقعية بالسطح المسطّح. تتغيّر الألوان تبعاً لكل صورة، إذ يُؤخذ اللون الرئيس للأشكال من اللون المكمّل للعنصر مع لمسة فلورية متضادة في سطوع متوسط إلى مرتفع وتشبع عالٍ وتباين قوي يبثّ حيوية ومرحاً وحماسة، على هيكل قطري تثبت فيه النجوم المسنّنة في أعلى اليسار وأسفل اليمين وتخرج عن الحافة مع هامش سفلي أوسع من العلوي. تقتصر الكتابة على النصف السفلي: عبارة قصيرة على لسان العنصر في أسفل اليسار، وعنوان مأخوذ من شيء أو فعل أو مكان محدد في الصورة من دون خواطر أو تأملات يُكتب بضربات ماركر متصلة مائلة تعبر فوق العنصر، وكتلة تاريخ ثقيلة بهيئة كعب تذكرة في الزاوية العليا اليمنى لتحقيق التوازن، وعند استخدام الصينية تُكتب بالأحرف المبسّطة بما يمنح العمل روح بوب الشارع من مطلع الألفية.",
     "traits": [
-      "قصّ فوتوغرافي دقيق ومقرّب",
-      "أرضية كريمية مسطّحة بلا ظل",
-      "نجوم مسنّنة ونقاط متناقصة",
-      "ألوان مكمّلة مع لمسة فلورية",
-      "عنوان ماركر مائل وتاريخ بهيئة تذكرة"
+      "لقطة مقرّبة لقصّ فوتوغرافي دقيق",
+      "خلفية كريمية دافئة مسطّحة بلا ظلال",
+      "انفجارات نجمية مسنّنة ونقاط يتناقص حجمها",
+      "ألوان متكاملة وألوان فلورية متضادة",
+      "كلمات مائلة بقلم ماركر وتاريخ على قصاصة تذكرة"
     ],
     "good": [
       "عنصر واحد واضح المحيط أو التعبير يصمد أمام التكبير المقرّب: كلب مبتسم، طائر زاهي الريش، بورتريه بتعبير لافت، يد تحمل حلوى",
